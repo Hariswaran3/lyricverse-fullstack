@@ -1,0 +1,23 @@
+﻿# Secrets & environment variables
+.env
+**/.env
+
+# Python virtual environments & cache
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+
+# Node / React build artifacts
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Java / Maven build & local Maven distribution
+target/
+**/target/
+apache-maven-3.9.9/
+**/apache-maven-3.9.9/
+.idea/
+*.iml
